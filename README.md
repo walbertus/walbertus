@@ -7,7 +7,7 @@
 
 #### 🔭 Latest releases I've contributed to
 
-- [jon4hz/jellysweep](https://github.com/jon4hz/jellysweep) ([v0.16.2](https://github.com/jon4hz/jellysweep/releases/tag/v0.16.2), 4 weeks ago) - 🧹 Jellysweep is a smart cleanup tool for your Jellyfin media server
+- [jon4hz/jellysweep](https://github.com/jon4hz/jellysweep) ([v0.16.2](https://github.com/jon4hz/jellysweep/releases/tag/v0.16.2), 1 month ago) - 🧹 Jellysweep is a smart cleanup tool for your Jellyfin media server
 
 #### 🔨 My recent Pull Requests
 
